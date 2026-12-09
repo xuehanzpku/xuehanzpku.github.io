@@ -1,0 +1,46 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Xuehan Zhou"
+  site-url: "https://xuehanzpku.github.io/"
+  repo-url: "https://github.com/xuehanzpku/xuehanzpku.github.io"
+  navbar:
+    title: "Xuehan Zhou"
+    left:
+      - href: index.qmd
+        text: Home
+      - href: research.qmd
+        text: Research
+      - href: publications.qmd
+        text: Publications
+      - href: projects.qmd
+        text: Projects
+      - href: teaching.qmd
+        text: Teaching
+      - href: about.qmd
+        text: About
+    right:
+      - text: 中文
+        href: cn/index.qmd
+      - icon: github
+        href: "https://github.com/xuehanzpku"
+        aria-label: GitHub
+  page-footer:
+    center: "© 2026 Xuehan Zhou · Built with Quarto"
+    background: light
+
+format:
+  html:
+    theme:
+      - cosmo
+      - assets/styles.css
+    toc: true
+    smooth-scroll: true
+    link-external-newwindow: true
+
+execute:
+  freeze: auto
+
+lang: en
