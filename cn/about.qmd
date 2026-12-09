@@ -1,0 +1,24 @@
+---
+title: "个人简介"
+lang: zh
+---
+
+**周雪涵**，北京大学教育经济研究所。
+
+研究领域包括高等教育政策评价、学生学习与发展，以及数智时代高等教育教学质量评价。研究采用定量实证方法，包括纵向数据分析、随机实验和准实验研究。
+
+## 教育经历
+
+- **博士（Ph.D.），Education Policy and Social Context**，加州大学尔湾分校（2017–2022）
+- **硕士（M.A.），公共管理**，清华大学（2014–2017）
+- **学士（B.A.），人力资源管理**，中央民族大学（2010–2014）
+
+## 工作经历
+
+- **北京大学博雅博士后**（2022–2024）
+- **Graduate Student Researcher, Higher Education Policy**，加州大学尔湾分校（2018–2022）
+
+## 联系方式
+
+- 邮箱：[xuehanz@pku.edu.cn](mailto:xuehanz@pku.edu.cn)
+- GitHub：[xuehanzpku](https://github.com/xuehanzpku)
