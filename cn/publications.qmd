@@ -1,0 +1,36 @@
+---
+title: "论文成果"
+lang: zh
+---
+
+以下论文列表依据个人学术简历整理。带 * 表示简历中标注的通讯作者。
+
+## 期刊论文与会议论文
+
+1. Li, Q., Zhou, X.*, & Xu, D. (2025). Unlocking success: Key features of college online pedagogical practices that predict better performance. *Computers & Education, 238*, 105376.
+2. Zhou, X., Ma, L., Bu, S., & Ha, W. (2025). Class Size and Student Academic and Behavioral Performance in College Synchronous Online Courses. *Research in Higher Education, 66*(3), 1–33.
+3. Zhou, X.*, Li, Q., & Xu, D. (2025). Does professional development for online instruction improve student course outcomes? *The Internet and Higher Education*, 100993.
+4. Zhou, X.*, Li, Q., Xu, D., Holton, A., & Sato, B. (2023). The promise of using study-together groups to promote engagement and performance in online courses: Experimental evidence on academic and non-cognitive outcomes. *The Internet and Higher Education, 59*, 100922.
+5. Zhou, X.*, Li, Q., Xu, D., Li, X., & Fischer, C. (2023). College online courses have strong design in scaffolding but vary widely in supporting student agency and interactivity. *The Internet and Higher Education, 58*, 100912.
+6. 周雪涵, 马莉萍, 郑翔睿. (2026). “态度—行为—能力”框架下的大学生生成式人工智能使用研究：特征、差异与关联分析. *中国电化教育*, (5), 57–66.
+7. 郑翔睿, 周雪涵*, 马莉萍. (2025). 顶尖高校本科生人工智能素养水平及群体差异——基于客观测评的实证研究. *复旦教育论坛, 23*(4), 38–48.
+8. 周雪涵, 李秋劼, 徐笛, 布拉德·博斯蒂安. (2022). 如何在在线学习中取得成功——基于美国18所社区学院的学生开放式问卷调查. *北京大学教育评论*, (3), 42–62+188.
+9. 周雪涵, 张羽. (2015). 高中阶段家庭教育成本及其影响因素分析. *清华大学教育研究*, (5), 110–117.
+10. Ma, L., Cui, H., & Zhou, X. (2026). Examining the Digital Divide in Online Learning during the COVID-19 Pandemic: Evidence from Undergraduates at 28 Research Universities. *Technology in Society*, 103280.
+11. Liu, Y., Penner, E. K., Solanki, S., & Zhou, X. (2025). What Educator Applicants’ Short Essays Tell You about Their Potential Job Fit and Performance. *Journal of Education Human Resources, 43*(2), 275–364.
+12. Xu, D., Li, Q., Orona, G. A., & Zhou, X. (2025). Interaction-Oriented Instructional Practices Show Promise in Enhancing Overall Performance and Narrowing Racial Achievement Gaps in College Online Courses. *Online Learning, 29*(3), 211–235.
+13. Li, Q., Zhou, X., Xu, D., Baker, R. B., & Holton, A. J. (2024, July). Varying Impacts: The Role of Student Self-Evaluation in Navigating Learning Analytics. In *Proceedings of the Eleventh ACM Conference on Learning@ Scale* (pp. 535–538).
+14. Xu, D., Zhang, Q., & Zhou, X. (2022). The Impact of Low-Ability Peers on Cognitive and Noncognitive Outcomes: Random Assignment Evidence on the Effects and Operating Channels. *Journal of Human Resources, 57*(2), 555–596.
+15. Li, Q., Zhou, X., Bostian, B., & Xu, D. (2021). How Can We Improve Online Learning at Community Colleges? Voices from Online Instructors and Students. *Online Learning, 25*(3).
+16. Xu, D., Ran, F. X., & Zhou, X. (2021). Adopting Online Learning in College Developmental Education Coursework: Impact on Course Persistence, Completion, and Subsequent Success. *American Journal of Distance Education*, 1–17.
+17. Liu, X., Qin, F., Zhou, X., Hu, X., & Zhang, Y.* (2020). Are Opportunities to Equalize Elite High Schools Discriminatory? Evidence from a Quasi-Experimental Design. *Asia Pacific Education Review, 21*(3), 351–364.
+18. 马莉萍, 郑翔睿, 周雪涵. (2026). 使用生成式人工智能辅助学习的学生类型画像——基于全国20所高校本科生调查的实证研究. *华东师范大学学报（教育科学版）, 44*(1), 65–79.
+19. 郑翔睿, 周雪涵, 马莉萍. (2025). “技术赋能”还是“工具依赖”?——生成式人工智能辅助大学生学习的文献综述. *世界教育经济学评论*, (1), 120–140.
+20. 李曼丽, 党漾, 周雪涵, 詹逸思. (2024). 拔尖学生本科培养的纵向追踪研究：以强基计划为例. *清华大学教育研究*, (6), 13–24.
+21. 马莉萍, 冯沁雪, 周雪涵. (2024). 宁做“鸡头”不做“凤尾”？——新高考背景下优质高中对学生学业表现的影响研究. *教育与经济, 40*(3), 47–57.
+22. 刘娟娟, 周雪涵, 徐舜平, 张羽. (2017). 乡村中学的翻转课堂研究——以山东省某镇中学为例. *教育发展研究*, (Z2), 15–24.
+
+## 其他发表成果
+
+- Xu, D., Li, Q., & Zhou, X. (2020). *Online course quality rubric: A toolbox*. Online Learning Research Center.
+- Zhang, Y., & Zhou, X. (2017). Can higher household education expenditure improve the national college entrance exam performance? Empirical evidence from Jinan, China. *Current Issues in Comparative Education, 19*(2), 8–32.
