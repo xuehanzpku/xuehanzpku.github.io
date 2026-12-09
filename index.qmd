@@ -1,48 +1,52 @@
 ---
 title: "Xuehan Zhou"
-subtitle: "Institute of Economics of Education · Peking University"
+subtitle: "Assistant Professor · Institute of Economics of Education, Peking University"
 ---
 
-::: {.lead}
-I am a researcher at the **Institute of Economics of Education, Peking University**.
-:::
-
-My research focuses on higher education policy, student learning and development, and the evaluation of educational practices and interventions. I am particularly interested in how educational environments and institutional arrangements shape students' learning experiences, time use, and academic outcomes, and how rigorous empirical evidence can inform improvements in higher education.
-
-::: {.profile-links}
-[Email](mailto:xuehanz@pku.edu.cn) · [GitHub](https://github.com/xuehanzpku)
-:::
+<div class="hero">
+  <div class="hero-photo">
+    <img src="assets/xuehan-zhou.jpg" alt="Portrait of Xuehan Zhou" />
+  </div>
+  <div class="hero-text">
+    <h1>Xuehan Zhou <span class="name-cn">周雪涵</span></h1>
+    <p class="academic-title">Assistant Professor</p>
+    <p class="affiliation">Institute of Economics of Education<br>Graduate School of Education<br>Peking University</p>
+    <p class="profile-links">
+      <a href="mailto:xuehanz@pku.edu.cn">Email</a>
+      <span>·</span>
+      <a href="https://github.com/xuehanzpku">GitHub</a>
+    </p>
+    <p>My research focuses on higher education policy evaluation and the quality of teaching and learning in the digital age. I study how educational policies, institutional environments, and emerging technologies shape students’ educational experiences and outcomes.</p>
+    <p>My work draws on quantitative research methods, longitudinal data, and experimental and quasi-experimental designs to generate evidence that can inform higher education policy and practice.</p>
+  </div>
+</div>
 
 ## Research interests
 
-::: {layout-ncol=2}
-::: {.research-card}
-### Higher education policy
+<div class="research-grid">
+  <div class="research-card">
+    <h3>Higher Education Policy and Evaluation</h3>
+    <p>Policy evaluation, institutional reform, and student learning and development in higher education.</p>
+  </div>
+  <div class="research-card">
+    <h3>Teaching and Learning Quality in the Digital Age</h3>
+    <p>Online teaching quality, instructional practices, and technology-enhanced learning environments.</p>
+  </div>
+  <div class="research-card">
+    <h3>Student Time Use and Learning</h3>
+    <p>Time allocation, time management, self-regulated learning, and academic procrastination.</p>
+  </div>
+  <div class="research-card">
+    <h3>Generative AI and Educational Innovation</h3>
+    <p>AI literacy, AI-supported learning, and the implications of generative AI for student development.</p>
+  </div>
+</div>
 
-Policy evaluation, institutional reform, and student outcomes in higher education.
-:::
+## Selected publications
 
-::: {.research-card}
-### Student time use and learning
+- Li, Q., Zhou, X.*, & Xu, D. (2025). [Unlocking success: Key features of college online pedagogical practices that predict better performance](https://doi.org/10.1016/j.compedu.2025.105376). *Computers & Education, 238*, 105376.
+- Zhou, X., Ma, L., Bu, S., & Ha, W. (2025). [Class size and student academic and behavioral performance in college synchronous online courses](https://doi.org/10.1007/s11162-025-09839-5). *Research in Higher Education, 66*, 19.
+- Zhou, X.*, Li, Q., & Xu, D. (2025). [Does professional development for online instruction improve student course outcomes?](https://doi.org/10.1016/j.iheduc.2025.100993). *The Internet and Higher Education, 65*, 100993.
+- Zhou, X.*, Li, Q., Xu, D., Holton, A., & Sato, B. (2023). [The promise of using study-together groups to promote engagement and performance in online courses](https://doi.org/10.1016/j.iheduc.2023.100922). *The Internet and Higher Education, 59*, 100922.
 
-Time allocation, time management, academic procrastination, and student development.
-:::
-
-::: {.research-card}
-### Digital learning and educational technology
-
-Online teaching quality, AI-supported learning, and technology-enhanced education.
-:::
-
-::: {.research-card}
-### Evidence-based educational interventions
-
-Randomized experiments and quantitative evaluation of educational programs and practices.
-:::
-:::
-
-## Current research
-
-My current research includes work on student time management and self-regulated learning, the effects of higher education policies on student outcomes, and the role of generative AI in teaching and learning.
-
-[Explore my research →](research.qmd) · [View publications →](publications.qmd)
+[View all publications →](publications.qmd)

@@ -2,9 +2,9 @@
 title: "About"
 ---
 
-I am **Xuehan Zhou**, affiliated with the **Institute of Economics of Education, Peking University**.
+I am **Xuehan Zhou (周雪涵)**, an Assistant Professor at the **Institute of Economics of Education, Graduate School of Education, Peking University**.
 
-My research interests include higher education policy evaluation, student learning and development, and the evaluation of teaching and learning in the digital era. My work draws on quantitative research methods, including longitudinal analysis, randomized experiments, and quasi-experimental approaches.
+My research focuses on higher education policy evaluation and the assessment of teaching and learning quality in the digital age. My broader interests include student learning and development, student time use and self-regulated learning, and the implications of generative AI for higher education. I use quantitative methods, longitudinal data, randomized experiments, and quasi-experimental designs to study educational policies and practices.
 
 ## Education
 
@@ -12,14 +12,25 @@ My research interests include higher education policy evaluation, student learni
 - **M.A. in Public Administration**, Tsinghua University (2014–2017)
 - **B.A. in Human Resource Management**, Minzu University of China (2010–2014)
 
-## Previous appointments
+## Academic appointments
 
+- **Assistant Professor**, Institute of Economics of Education, Graduate School of Education, Peking University
 - **Boya Postdoctoral Fellow**, Peking University (2022–2024)
 - **Graduate Student Researcher, Higher Education Policy**, University of California, Irvine (2018–2022)
 
+## Research interests
+
+- Higher education policy and evaluation
+- Teaching and learning quality in the digital age
+- Student time use, self-regulated learning, and academic development
+- Generative AI and educational innovation
+
 ## Contact
 
-- Email: [xuehanz@pku.edu.cn](mailto:xuehanz@pku.edu.cn)
-- GitHub: [xuehanzpku](https://github.com/xuehanzpku)
+Institute of Economics of Education  
+Graduate School of Education  
+Peking University
 
-[Download CV](cv/Xuehan_Zhou_CV.pdf) *(CV file to be added.)*
+Email: [xuehanz@pku.edu.cn](mailto:xuehanz@pku.edu.cn)
+
+[View my research](research.qmd) · [View publications](publications.qmd)

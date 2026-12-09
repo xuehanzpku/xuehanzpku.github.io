@@ -3,15 +3,18 @@
   --site-muted: #64748b;
   --site-accent: #285b83;
   --site-line: #e5eaf0;
+  --site-soft: #f7f9fb;
 }
 
 body {
   color: var(--site-ink);
   line-height: 1.72;
+  font-size: 1rem;
 }
 
 .navbar {
   border-bottom: 1px solid var(--site-line);
+  box-shadow: none;
 }
 
 .navbar-brand {
@@ -26,50 +29,124 @@ h1, h2, h3 {
 
 h1 {
   font-weight: 650;
-  margin-bottom: 0.6rem;
+  margin-bottom: 0.55rem;
 }
 
-.lead {
-  max-width: 52rem;
-  color: #42536a;
-  font-size: 1.18rem;
-  line-height: 1.8;
-  margin: 1.4rem 0 1.1rem;
-}
-
-.profile-links {
-  margin: 1.2rem 0 2.4rem;
-  color: var(--site-muted);
+h2 {
+  font-size: 1.55rem;
+  font-weight: 620;
+  margin-top: 2.5rem;
+  margin-bottom: 1.15rem;
+  padding-bottom: 0.45rem;
+  border-bottom: 1px solid var(--site-line);
 }
 
 a {
   color: var(--site-accent);
 }
 
+#quarto-content {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding-bottom: 3.5rem;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 245px minmax(0, 1fr);
+  gap: 2.6rem;
+  align-items: start;
+  margin: 1.2rem 0 2.6rem;
+}
+
+.hero-photo img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 5 / 6;
+  object-fit: cover;
+  object-position: center 34%;
+  border-radius: 3px;
+}
+
+.hero-text h1 {
+  font-size: clamp(2rem, 4vw, 2.65rem);
+  margin-top: 0.1rem;
+}
+
+.name-cn {
+  display: inline-block;
+  color: var(--site-muted);
+  font-size: 0.58em;
+  font-weight: 450;
+  margin-left: 0.35rem;
+  letter-spacing: 0;
+}
+
+.academic-title {
+  color: var(--site-accent);
+  font-size: 1.12rem;
+  font-weight: 600;
+  margin: 0.2rem 0 0.25rem;
+}
+
+.affiliation {
+  color: #526174;
+  line-height: 1.55;
+  margin-bottom: 0.7rem;
+}
+
+.profile-links {
+  display: flex;
+  gap: 0.65rem;
+  align-items: center;
+  margin: 0.8rem 0 1.1rem;
+  font-size: 0.94rem;
+}
+
+.research-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.85rem;
+}
+
 .research-card {
   border: 1px solid var(--site-line);
-  border-radius: 0.65rem;
-  padding: 1.1rem 1.2rem;
-  margin: 0.4rem 0 0.8rem;
+  border-radius: 5px;
+  padding: 1.05rem 1.2rem;
   background: #fff;
 }
 
 .research-card h3 {
-  font-size: 1.08rem;
-  margin-top: 0;
+  font-size: 1.04rem;
+  font-weight: 620;
+  margin: 0 0 0.4rem;
 }
 
 .research-card p {
   color: #526174;
-  margin-bottom: 0;
-}
-
-#quarto-content {
-  padding-bottom: 3rem;
+  margin: 0;
+  font-size: 0.95rem;
 }
 
 .page-footer {
   border-top: 1px solid var(--site-line);
   color: var(--site-muted);
   font-size: 0.9rem;
+}
+
+@media (max-width: 700px) {
+  #quarto-content {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+  .hero-photo {
+    max-width: 230px;
+  }
+  .research-grid {
+    grid-template-columns: 1fr;
+  }
 }

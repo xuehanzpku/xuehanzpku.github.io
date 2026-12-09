@@ -2,36 +2,48 @@
 title: "Publications"
 ---
 
-The following list is based on my academic CV. For bibliographic corrections or updates, please contact me.
+An asterisk (*) indicates corresponding author, as marked in my CV. DOI links are provided where verified.
 
-## Journal articles and conference proceedings
+## English-language journal articles
 
-1. Li, Q., Zhou, X.*, & Xu, D. (2025). Unlocking success: Key features of college online pedagogical practices that predict better performance. *Computers & Education, 238*, 105376.
-2. Zhou, X., Ma, L., Bu, S., & Ha, W. (2025). Class Size and Student Academic and Behavioral Performance in College Synchronous Online Courses. *Research in Higher Education, 66*(3), 1–33.
-3. Zhou, X.*, Li, Q., & Xu, D. (2025). Does professional development for online instruction improve student course outcomes? *The Internet and Higher Education*, 100993.
-4. Zhou, X.*, Li, Q., Xu, D., Holton, A., & Sato, B. (2023). The promise of using study-together groups to promote engagement and performance in online courses: Experimental evidence on academic and non-cognitive outcomes. *The Internet and Higher Education, 59*, 100922.
-5. Zhou, X.*, Li, Q., Xu, D., Li, X., & Fischer, C. (2023). College online courses have strong design in scaffolding but vary widely in supporting student agency and interactivity. *The Internet and Higher Education, 58*, 100912.
-6. Zhou, X., Ma, L., & Zheng, X. (2026). “Attitude–behavior–competence” framework for understanding college students' generative AI use: Characteristics, differences, and associations. *China Educational Technology*, (5), 57–66. [Chinese]
-7. Zheng, X., Zhou, X.*, & Ma, L. (2025). AI literacy among undergraduates at top universities: Levels and group differences based on objective assessment. *Fudan Education Forum, 23*(4), 38–48. [Chinese]
-8. Zhou, X., Li, Q., Xu, D., & Bostian, B. (2022). How can students succeed in online learning? Evidence from open-ended surveys of students at 18 community colleges in the United States. *Peking University Education Review*, (3), 42–62+188. [Chinese]
-9. Zhou, X., & Zhang, Y. (2015). Household education expenditure in senior high school and its influencing factors. *Tsinghua Journal of Education*, (5), 110–117. [Chinese]
-10. Ma, L., Cui, H., & Zhou, X. (2026). Examining the digital divide in online learning during the COVID-19 pandemic: Evidence from undergraduates at 28 research universities. *Technology in Society*, 103280.
-11. Liu, Y., Penner, E. K., Solanki, S., & Zhou, X. (2025). What educator applicants' short essays tell you about their potential job fit and performance. *Journal of Education Human Resources, 43*(2), 275–364.
-12. Xu, D., Li, Q., Orona, G. A., & Zhou, X. (2025). Interaction-oriented instructional practices show promise in enhancing overall performance and narrowing racial achievement gaps in college online courses. *Online Learning, 29*(3), 211–235.
-13. Li, Q., Zhou, X., Xu, D., Baker, R. B., & Holton, A. J. (2024, July). Varying impacts: The role of student self-evaluation in navigating learning analytics. In *Proceedings of the Eleventh ACM Conference on Learning@ Scale* (pp. 535–538).
-14. Xu, D., Zhang, Q., & Zhou, X. (2022). The impact of low-ability peers on cognitive and noncognitive outcomes: Random assignment evidence on the effects and operating channels. *Journal of Human Resources, 57*(2), 555–596.
-15. Li, Q., Zhou, X., Bostian, B., & Xu, D. (2021). How can we improve online learning at community colleges? Voices from online instructors and students. *Online Learning, 25*(3).
-16. Xu, D., Ran, F. X., & Zhou, X. (2021). Adopting online learning in college developmental education coursework: Impact on course persistence, completion, and subsequent success. *American Journal of Distance Education*, 1–17.
-17. Liu, X., Qin, F., Zhou, X., Hu, X., & Zhang, Y.* (2020). Are opportunities to equalize elite high schools discriminatory? Evidence from a quasi-experimental design. *Asia Pacific Education Review, 21*(3), 351–364.
-18. Ma, L., Zheng, X., & Zhou, X. (2026). Student profiles of generative AI-assisted learning: Evidence from a survey of undergraduates at 20 universities in China. *Journal of East China Normal University (Educational Sciences), 44*(1), 65–79. [Chinese]
-19. Zheng, X., Zhou, X., & Ma, L. (2025). “Technology empowerment” or “tool dependence”? A review of generative AI-assisted college learning. *World Education Economics Review*, (1), 120–140. [Chinese]
-20. Li, M., Dang, Y., Zhou, X., & Zhan, Y. (2024). A longitudinal study of undergraduate education for top students: Evidence from the Qiangji Program. *Tsinghua Journal of Education*, (6), 13–24. [Chinese]
-21. Ma, L., Feng, Q., & Zhou, X. (2024). Better to be a big fish in a small pond? The effects of high-quality high schools on student academic performance under China's new college entrance examination. *Education & Economics, 40*(3), 47–57. [Chinese]
-22. Liu, J., Zhou, X., Xu, S., & Zhang, Y. (2017). A study of flipped classrooms in rural middle schools: Evidence from a township middle school in Shandong Province. *Education Development Research*, (Z2), 15–24. [Chinese]
+1. Li, Q., Zhou, X.*, & Xu, D. (2025). Unlocking success: Key features of college online pedagogical practices that predict better performance. *Computers & Education, 238*, 105376. [https://doi.org/10.1016/j.compedu.2025.105376](https://doi.org/10.1016/j.compedu.2025.105376)
+2. Zhou, X., Ma, L., Bu, S., & Ha, W. (2025). Class size and student academic and behavioral performance in college synchronous online courses. *Research in Higher Education, 66*, Article 19. [https://doi.org/10.1007/s11162-025-09839-5](https://doi.org/10.1007/s11162-025-09839-5)
+3. Zhou, X.*, Li, Q., & Xu, D. (2025). Does professional development for online instruction improve student course outcomes? *The Internet and Higher Education, 65*, 100993. [https://doi.org/10.1016/j.iheduc.2025.100993](https://doi.org/10.1016/j.iheduc.2025.100993)
+4. Zhou, X.*, Li, Q., Xu, D., Holton, A., & Sato, B. (2023). The promise of using study-together groups to promote engagement and performance in online courses: Experimental evidence on academic and non-cognitive outcomes. *The Internet and Higher Education, 59*, 100922. [https://doi.org/10.1016/j.iheduc.2023.100922](https://doi.org/10.1016/j.iheduc.2023.100922)
+5. Zhou, X.*, Li, Q., Xu, D., Li, X., & Fischer, C. (2023). College online courses have strong design in scaffolding but vary widely in supporting student agency and interactivity. *The Internet and Higher Education, 58*, 100912. [https://doi.org/10.1016/j.iheduc.2023.100912](https://doi.org/10.1016/j.iheduc.2023.100912)
+6. Ma, L., Cui, H., & Zhou, X. (2026). Examining the digital divide in online learning during the COVID-19 pandemic: Evidence from undergraduates at 28 research universities. *Technology in Society*, 103280.
+7. Liu, Y., Penner, E. K., Solanki, S., & Zhou, X. (2025). What educator applicants’ short essays tell you about their potential job fit and performance. *Journal of Education Human Resources, 43*(2), 275–364.
+8. Xu, D., Li, Q., Orona, G. A., & Zhou, X. (2025). Interaction-oriented instructional practices show promise in enhancing overall performance and narrowing racial achievement gaps in college online courses. *Online Learning, 29*(3), 211–235.
+9. Xu, D., Zhang, Q., & Zhou, X. (2022). The impact of low-ability peers on cognitive and noncognitive outcomes: Random assignment evidence on the effects and operating channels. *Journal of Human Resources, 57*(2), 555–596.
+10. Li, Q., Zhou, X., Bostian, B., & Xu, D. (2021). How can we improve online learning at community colleges? Voices from online instructors and students. *Online Learning, 25*(3).
+11. Xu, D., Ran, F. X., & Zhou, X. (2021). Adopting online learning in college developmental education coursework: Impact on course persistence, completion, and subsequent success. *American Journal of Distance Education*, 1–17.
+12. Liu, X., Qin, F., Zhou, X., Hu, X., & Zhang, Y.* (2020). Are opportunities to equalize elite high schools discriminatory? Evidence from a quasi-experimental design. *Asia Pacific Education Review, 21*(3), 351–364.
+
+## Chinese-language journal articles
+
+1. Zhou, X., Ma, L., & Zheng, X. (2026). “态度—行为—能力”框架下的大学生生成式人工智能使用研究：特征、差异与关联分析. *中国电化教育*, (5), 57–66. [In Chinese]
+2. Zheng, X., Zhou, X.*, & Ma, L. (2025). 顶尖高校本科生人工智能素养水平及群体差异——基于客观测评的实证研究. *复旦教育论坛, 23*(4), 38–48. [In Chinese]
+3. Zhou, X., Li, Q., Xu, D., & Bostian, B. (2022). 如何在在线学习中取得成功——基于美国18所社区学院的学生开放式问卷调查. *北京大学教育评论*, (3), 42–62+188. [In Chinese]
+4. Zhou, X., & Zhang, Y. (2015). 高中阶段家庭教育成本及其影响因素分析. *清华大学教育研究*, (5), 110–117. [In Chinese]
+5. Ma, L., Zheng, X., & Zhou, X. (2026). 使用生成式人工智能辅助学习的学生类型画像——基于全国20所高校本科生调查的实证研究. *华东师范大学学报（教育科学版）, 44*(1), 65–79. [In Chinese]
+6. Zheng, X., Zhou, X., & Ma, L. (2025). “技术赋能”还是“工具依赖”？——生成式人工智能辅助大学生学习的文献综述. *世界教育经济学评论*, (1), 120–140. [In Chinese]
+7. Li, M., Dang, Y., Zhou, X., & Zhan, Y. (2024). 拔尖学生本科培养的纵向追踪研究：以强基计划为例. *清华大学教育研究*, (6), 13–24. [In Chinese]
+8. Ma, L., Feng, Q., & Zhou, X. (2024). 宁做“鸡头”不做“凤尾”？——新高考背景下优质高中对学生学业表现的影响研究. *教育与经济, 40*(3), 47–57. [In Chinese]
+9. Liu, J., Zhou, X., Xu, S., & Zhang, Y. (2017). 乡村中学的翻转课堂研究——以山东省某镇中学为例. *教育发展研究*, (Z2), 15–24. [In Chinese]
+
+## Conference proceedings
+
+- Li, Q., Zhou, X., Xu, D., Baker, R. B., & Holton, A. J. (2024, July). Varying impacts: The role of student self-evaluation in navigating learning analytics. In *Proceedings of the Eleventh ACM Conference on Learning@ Scale* (pp. 535–538).
 
 ## Other publications
 
 - Xu, D., Li, Q., & Zhou, X. (2020). *Online course quality rubric: A toolbox*. Online Learning Research Center.
 - Zhang, Y., & Zhou, X. (2017). Can higher household education expenditure improve the national college entrance exam performance? Empirical evidence from Jinan, China. *Current Issues in Comparative Education, 19*(2), 8–32.
 
-*An asterisk indicates corresponding author, as marked in the CV. Publication metadata and links will be updated as needed.*
+## Manuscripts
+
+The following statuses are reproduced from my CV and may be updated as manuscripts progress.
+
+- Ma, L., Feng, Q., & Zhou, X. (Under review). The influence of selective high schools on students’ academic performance and college admission. *Asia Pacific Education Review*.
+- Li, Q., Zhou, X.*, & Xu, D. (In preparation). Can student-facing analytics improve online students’ effort and success?
+- Li, X.-F., Li, Q., Zhou, X., Xu, D., & Holton, A. (Revise and resubmit). Does study group composition matter? Exploring impact and mechanisms in online STEM courses.

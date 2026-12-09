@@ -2,29 +2,23 @@
 title: "Teaching"
 ---
 
-## Peking University
+## Courses taught at Peking University
 
-**Lecturer, School of Education**
+- Advanced Quantitative Methods (graduate course)
+- Frontiers in Educational Research (undergraduate interdisciplinary program)
+- Research Processes and Methods in Education (doctoral course)
+- Research Design in Economics of Education (doctoral course)
+- The World of Education through the Lens of Economics (undergraduate general education course)
 
-- Advanced Quantitative Research Methods (graduate course), 2025–2026
-- Topics in Educational Research Frontiers (undergraduate interdisciplinary talent program), 2025–2026
-- Educational Research Processes and Methods (doctoral course), 2024–2025
-- Research Design in Economics of Education (doctoral course), 2023–2024
-- The World of Education through the Lens of Economics (undergraduate general education course), 2023
+## Teaching assistantships at the University of California, Irvine
 
-## University of California, Irvine
+- EDUC 287B: Causal Inference (doctoral course)
+- EDUC 15: Statistics for Educational Research
+- EDUC 10: Educational Research Design
+- EDUC 126: Ethics & Education
+- EDUC 175: Foundations of Education
 
-**Teaching Assistant, School of Education**
+## Teaching assistantships at Tsinghua University
 
-- EDUC 287B: Causal Inference (doctoral course), 2021
-- EDUC 15: Statistics for Educational Research (undergraduate course), 2021
-- EDUC 10: Educational Research Design (undergraduate course), 2020
-- EDUC 126: Ethics & Education (undergraduate course), 2018
-- EDUC 175: Foundations of Education (undergraduate course), 2018
-
-## Tsinghua University
-
-**Teaching Assistant, Institute of Education**
-
-- Advanced Quantitative Research Methods (doctoral course), 2016
-- Introductory Quantitative Research Methods (doctoral course), 2015
+- Advanced Quantitative Research Methods (doctoral course)
+- Introductory Quantitative Research Methods (doctoral course)
