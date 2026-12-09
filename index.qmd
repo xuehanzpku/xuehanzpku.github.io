@@ -1,0 +1,48 @@
+---
+title: "Xuehan Zhou"
+subtitle: "Institute of Economics of Education · Peking University"
+---
+
+::: {.lead}
+I am a researcher at the **Institute of Economics of Education, Peking University**.
+:::
+
+My research focuses on higher education policy, student learning and development, and the evaluation of educational practices and interventions. I am particularly interested in how educational environments and institutional arrangements shape students' learning experiences, time use, and academic outcomes, and how rigorous empirical evidence can inform improvements in higher education.
+
+::: {.profile-links}
+[Email](mailto:xuehanz@pku.edu.cn) · [GitHub](https://github.com/xuehanzpku)
+:::
+
+## Research interests
+
+::: {layout-ncol=2}
+::: {.research-card}
+### Higher education policy
+
+Policy evaluation, institutional reform, and student outcomes in higher education.
+:::
+
+::: {.research-card}
+### Student time use and learning
+
+Time allocation, time management, academic procrastination, and student development.
+:::
+
+::: {.research-card}
+### Digital learning and educational technology
+
+Online teaching quality, AI-supported learning, and technology-enhanced education.
+:::
+
+::: {.research-card}
+### Evidence-based educational interventions
+
+Randomized experiments and quantitative evaluation of educational programs and practices.
+:::
+:::
+
+## Current research
+
+My current research includes work on student time management and self-regulated learning, the effects of higher education policies on student outcomes, and the role of generative AI in teaching and learning.
+
+[Explore my research →](research.qmd) · [View publications →](publications.qmd)
