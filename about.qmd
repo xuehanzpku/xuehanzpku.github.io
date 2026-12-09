@@ -1,0 +1,25 @@
+---
+title: "About"
+---
+
+I am **Xuehan Zhou**, affiliated with the **Institute of Economics of Education, Peking University**.
+
+My research interests include higher education policy evaluation, student learning and development, and the evaluation of teaching and learning in the digital era. My work draws on quantitative research methods, including longitudinal analysis, randomized experiments, and quasi-experimental approaches.
+
+## Education
+
+- **Ph.D. in Education Policy and Social Context**, University of California, Irvine (2017–2022)
+- **M.A. in Public Administration**, Tsinghua University (2014–2017)
+- **B.A. in Human Resource Management**, Minzu University of China (2010–2014)
+
+## Previous appointments
+
+- **Boya Postdoctoral Fellow**, Peking University (2022–2024)
+- **Graduate Student Researcher, Higher Education Policy**, University of California, Irvine (2018–2022)
+
+## Contact
+
+- Email: [xuehanz@pku.edu.cn](mailto:xuehanz@pku.edu.cn)
+- GitHub: [xuehanzpku](https://github.com/xuehanzpku)
+
+[Download CV](cv/Xuehan_Zhou_CV.pdf) *(CV file to be added.)*
