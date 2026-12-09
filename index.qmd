@@ -1,46 +1,63 @@
 ---
 title: "Xuehan Zhou"
-subtitle: "Assistant Professor · Institute of Economics of Education, Peking University"
+toc: false
 ---
 
-<div class="hero">
-  <div class="hero-photo">
-    <img src="assets/xuehan-zhou.jpg" alt="Portrait of Xuehan Zhou" />
-  </div>
-  <div class="hero-text">
-    <h1>Xuehan Zhou <span class="name-cn">周雪涵</span></h1>
-    <p class="academic-title">Assistant Professor</p>
-    <p class="affiliation">Institute of Economics of Education<br>Graduate School of Education<br>Peking University</p>
-    <p class="profile-links">
-      <a href="mailto:xuehanz@pku.edu.cn">Email</a>
-      <span>·</span>
-      <a href="https://github.com/xuehanzpku">GitHub</a>
-    </p>
-    <p>My research focuses on higher education policy evaluation and the quality of teaching and learning in the digital age. I study how educational policies, institutional environments, and emerging technologies shape students’ educational experiences and outcomes.</p>
-    <p>My work draws on quantitative research methods, longitudinal data, and experimental and quasi-experimental designs to generate evidence that can inform higher education policy and practice.</p>
-  </div>
-</div>
+::: {.hero}
+
+::: {.hero-photo}
+![](assets/xuehan-zhou.jpg){fig-alt="Portrait of Xuehan Zhou"}
+:::
+
+::: {.hero-text}
+
+## Xuehan Zhou · 周雪涵 {.unnumbered}
+
+[Assistant Professor]{.academic-title}
+
+Institute of Economics of Education  
+Graduate School of Education  
+Peking University
+
+[Email](mailto:xuehanz@pku.edu.cn) · [GitHub](https://github.com/xuehanzpku)
+
+My research focuses on higher education policy evaluation and the quality of teaching and learning in the digital age. I study how educational policies, institutional environments, and emerging technologies shape students’ educational experiences and outcomes.
+
+My work draws on quantitative research methods, longitudinal data, and experimental and quasi-experimental designs to generate evidence that can inform higher education policy and practice.
+
+:::
+
+:::
 
 ## Research interests
 
-<div class="research-grid">
-  <div class="research-card">
-    <h3>Higher Education Policy and Evaluation</h3>
-    <p>Policy evaluation, institutional reform, and student learning and development in higher education.</p>
-  </div>
-  <div class="research-card">
-    <h3>Teaching and Learning Quality in the Digital Age</h3>
-    <p>Online teaching quality, instructional practices, and technology-enhanced learning environments.</p>
-  </div>
-  <div class="research-card">
-    <h3>Student Time Use and Learning</h3>
-    <p>Time allocation, time management, self-regulated learning, and academic procrastination.</p>
-  </div>
-  <div class="research-card">
-    <h3>Generative AI and Educational Innovation</h3>
-    <p>AI literacy, AI-supported learning, and the implications of generative AI for student development.</p>
-  </div>
-</div>
+::: {.research-grid}
+
+::: {.research-card}
+### Higher Education Policy and Evaluation
+
+Policy evaluation, institutional reform, and student learning and development in higher education.
+:::
+
+::: {.research-card}
+### Teaching and Learning Quality in the Digital Age
+
+Online teaching quality, instructional practices, and technology-enhanced learning environments.
+:::
+
+::: {.research-card}
+### Student Time Use and Learning
+
+Time allocation, time management, self-regulated learning, and academic procrastination.
+:::
+
+::: {.research-card}
+### Generative AI and Educational Innovation
+
+AI literacy, AI-supported learning, and the implications of generative AI for student development.
+:::
+
+:::
 
 ## Selected publications
 
