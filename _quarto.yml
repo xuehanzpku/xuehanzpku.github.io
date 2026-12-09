@@ -33,9 +33,8 @@ website:
 
 format:
   html:
-    theme:
-      - cosmo
-      - assets/styles.css
+    theme: cosmo
+    css: assets/styles.css
     toc: true
     smooth-scroll: true
     link-external-newwindow: true
