@@ -1,5 +1,5 @@
 ---
-title: "研究项目"
+title: "科研资助"
 lang: zh
 ---
 
