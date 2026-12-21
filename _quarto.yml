@@ -1,6 +1,8 @@
 project:
   type: website
   output-dir: _site
+  resources:
+    - assets/advanced-quantitative-methods-syllabus-2026.pdf
 
 website:
   title: "Xuehan Zhou"
@@ -20,9 +22,6 @@ website:
     right:
       - text: 中文
         href: cn/index.qmd
-      - icon: github
-        href: "https://github.com/xuehanzpku"
-        aria-label: GitHub
   page-footer:
     center: "© 2026 Xuehan Zhou · Built with Quarto"
     background: light

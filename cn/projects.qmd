@@ -1,32 +1,53 @@
 ---
-title: "科研资助"
+title: "科研资助 · Grants"
 lang: zh
 ---
 
-## 主持项目
+## 主持项目 · Principal investigator
 
-### 拔尖创新人才时间管理评估及教育干预研究——基于自主学习理论
+- **拔尖创新人才时间管理评估及教育干预研究——基于自主学习理论**  
+  Time management assessment and educational intervention for top innovative talent — a self-regulated learning perspective  
+  国家自然科学基金青年科学基金项目 · National Natural Science Foundation of China, Young Scientists Fund · 2025–2027 · 项目编号 / Grant No. 72404015
 
-**国家自然科学基金青年科学基金项目** · 2025–2027 · 项目编号：72404015
+- **生成式人工智能辅助学习及其对大学生发展的影响**  
+  Generative AI-assisted learning and its impact on college students’ development  
+  北京大学学科建设项目 · Peking University Discipline Development Project · 2025–2027 · 项目编号 / Grant No. 7100604878
 
-### 生成式人工智能辅助学习及其对大学生发展的影响
+- **同步直播课程中人际交互教学策略评价与优化路径研究**  
+  Evaluation and optimization of interpersonal interaction strategies in synchronous online courses  
+  北京市教育科学“十四五”规划青年专项课题 · Beijing Education Science 14th Five-Year Plan, Youth Special Project · 2023–2026 · 项目编号 / Grant No. CDCA23125
 
-**北京大学学科建设项目** · 2025–2027
+- **数字化背景下高校在线教育高质量发展与多元评价研究**  
+  High-quality development and multidimensional evaluation of online higher education in the digital era  
+  中国博士后科学基金面上资助项目 · China Postdoctoral Science Foundation, General Program · 2023–2024 · 项目编号 / Grant No. 2023M740060
 
-### 同步直播课程中人际交互教学策略评价与优化路径研究
+## 参与项目 · Participating investigator
 
-**北京市教育科学“十四五”规划青年专项课题** · 2023–2026 · 项目编号：CDCA23125
+- **强基计划下拔尖创新人才培养追踪评价研究**  
+  Longitudinal tracking and evaluation of top innovative talent development under the Qiangji Program  
+  北京市社会科学基金规划项目重点课题 · Beijing Social Science Fund, Key Project · 2024–2027
 
-### 数字化背景下高校在线教育高质量发展与多元评价研究
+- **拔尖创新人才选拔与培养研究**  
+  Research on the selection and development of top innovative talent  
+  国家社会科学基金教育学重大项目 · Major Project of the National Social Science Fund of China in Education · 2023–2026 · 项目编号 / Grant No. VFA230007
 
-**中国博士后科学基金面上资助项目** · 2023–2024 · 项目编号：2023M740060
+- **数字化背景下的教育质量评价**  
+  Educational quality evaluation in the digital era  
+  高校人文社会科学重点研究基地重大项目 · Major Project of Key Research Institutes of Humanities and Social Sciences in Universities · 2022–2025 · 项目编号 / Grant No. 22JJD880002
 
-## 参与项目
+- **社区学院在线教学教师专业发展与学生学习结果**  
+  Online instructor professional development and student outcomes in community colleges  
+  美国教育科学研究院 · Institute of Education Sciences (IES) · 2021–2022 · 项目编号 / Grant No. R305A210455
 
-- 强基计划下拔尖创新人才培养追踪评价研究。北京市社会科学基金规划项目重点课题（2024–2027）。
-- 拔尖创新人才选拔与培养研究。国家社会科学基金教育学重大项目（2023–2026），项目编号：VFA230007。
-- 数字化背景下的教育质量评价。高校人文社会科学重点研究基地重大项目（2022–2025），项目编号：22JJD880002。
-- Online instructor professional development and student outcomes in community colleges. Institute of Education Sciences Foundation（2018–2021），项目编号：R305A210455。
-- CAREER: Multidimensional support to improve distance learning experience in community college STEM gateway courses (mixed methods). National Science Foundation（2019–2022），项目编号：1750386。
-- Solving the equation: Recruiting, hiring, and retaining math and science teachers. National Science Foundation（2018–2019），项目编号：1620419。
-- Getting a jump on college: How to strengthen the impact of college acceleration strategies on college-going and success by underrepresented high school students. Gates Foundation（2018–2019）。
+- **CAREER：通过多维支持改善社区学院 STEM 入门课程的远程学习体验（混合研究方法）**  
+  CAREER: Multidimensional support to improve distance learning experience in community college STEM gateway courses (mixed methods)  
+  美国国家科学基金会 · National Science Foundation (NSF) · 2019–2022 · 项目编号 / Grant No. 1750386
+
+- **破解难题：数学与科学教师的招聘、聘用与留任**  
+  Solving the equation: Recruiting, hiring, and retaining math and science teachers  
+  美国国家科学基金会 · National Science Foundation (NSF) · 2018–2021 · 项目编号 / Grant No. 1620419
+
+- **提前迈入大学：如何增强大学加速学习策略对代表性不足的高中生升学与学业成功的影响**  
+  Getting a jump on college: How to strengthen the impact of college acceleration strategies on college-going and success by underrepresented high school students  
+  比尔及梅琳达·盖茨基金会 · Bill & Melinda Gates Foundation · 2018–2019
+
