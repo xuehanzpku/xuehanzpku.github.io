@@ -42,4 +42,34 @@ My work draws on quantitative research methods, longitudinal data, and experimen
 
 :::
 
+## Research interests
+
+::: {.research-grid}
+
+::: {.research-card}
+### Higher Education Policy and Evaluation
+
+Policy evaluation, institutional reform, and student learning and development in higher education.
+:::
+
+::: {.research-card}
+### Teaching and Learning Quality in the Digital Age
+
+Online teaching quality, instructional practices, and technology-enhanced learning environments.
+:::
+
+::: {.research-card}
+### Student Time Use and Learning
+
+Time allocation, time management, self-regulated learning, and academic procrastination.
+:::
+
+::: {.research-card}
+### Generative AI and Educational Innovation
+
+AI literacy, AI-supported learning, and the implications of generative AI for student development.
+:::
+
+:::
+
 :::
