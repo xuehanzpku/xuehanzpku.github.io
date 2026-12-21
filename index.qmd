@@ -1,6 +1,9 @@
 ---
 title: "Xuehan Zhou"
 toc: false
+include-in-header:
+  text: |
+    <style>#title-block-header { display: none; }</style>
 ---
 
 ::: {.hero}
@@ -19,7 +22,7 @@ Institute of Economics of Education
 Graduate School of Education  
 Peking University
 
-[Email](mailto:xuehanz@pku.edu.cn) · [GitHub](https://github.com/xuehanzpku)
+[Email](mailto:xuehanz@pku.edu.cn) · [GitHub](https://github.com/xuehanzpku) · [Google Scholar](https://scholar.google.com/citations?user=Xdfbpc0AAAAJ&hl=en)
 
 My research focuses on higher education policy evaluation and the quality of teaching and learning in the digital age. I study how educational policies, institutional environments, and emerging technologies shape students’ educational experiences and outcomes.
 

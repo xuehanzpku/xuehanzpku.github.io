@@ -11,7 +11,7 @@ lang: zh
 我尤其关注教育环境与制度安排如何影响学生的学习体验、时间利用和学业结果，以及如何通过严谨的实证研究为高等教育改进提供证据。
 
 ::: {.profile-links}
-[电子邮件](mailto:xuehanz@pku.edu.cn) · [GitHub](https://github.com/xuehanzpku)
+[电子邮件](mailto:xuehanz@pku.edu.cn) · [GitHub](https://github.com/xuehanzpku) · [Google Scholar](https://scholar.google.com/citations?user=Xdfbpc0AAAAJ&hl=en)
 :::
 
 ## 研究方向

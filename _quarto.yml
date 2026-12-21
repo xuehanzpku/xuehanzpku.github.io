@@ -19,8 +19,6 @@ website:
         text: Projects
       - href: teaching.qmd
         text: Teaching
-      - href: about.qmd
-        text: About
     right:
       - text: 中文
         href: cn/index.qmd
