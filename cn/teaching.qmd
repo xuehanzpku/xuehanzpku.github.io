@@ -7,22 +7,26 @@ lang: zh
 
 - **高级定量分析方法**  
   Advanced Quantitative Methods  
-  硕博生课程 · Graduate course (master’s and doctoral students) · 2025–2026  
-  [2026年秋季课程大纲（PDF） · Fall 2026 syllabus](../assets/advanced-quantitative-methods-syllabus-2026.pdf)
+  硕博生课程 · Graduate course (master’s and doctoral students)  
+  [课程大纲（PDF） · Syllabus](../assets/advanced-quantitative-methods-syllabus-2026.pdf)
+
+- **教育统计和计量**  
+  Educational Statistics and Econometrics  
+  研究生课程 · Graduate course
 
 - **教育研究前沿专题**  
   Frontiers in Educational Research  
-  本科跨学科人才培养项目 · Undergraduate interdisciplinary program · 2025–2026
+  本科跨学科人才培养项目 · Undergraduate interdisciplinary program
 
 - **教育研究过程与方法**  
   Research Processes and Methods in Education  
-  博士生课程 · Doctoral course · 2024–2025
+  博士生课程 · Doctoral course
 
 - **教育经济研究设计**  
   Research Design in Economics of Education  
-  博士生课程 · Doctoral course · 2023–2024
+  博士生课程 · Doctoral course
 
 - **经济学视角下的教育世界**  
   The World of Education through the Lens of Economics  
-  本科生通识课 · Undergraduate general education course · 2023
+  本科生通识课 · Undergraduate general education course
 

@@ -19,9 +19,6 @@ website:
         text: Grants
       - href: teaching.qmd
         text: Teaching
-    right:
-      - text: 中文
-        href: cn/index.qmd
   page-footer:
     center: "© 2026 Xuehan Zhou · Built with Quarto"
     background: light

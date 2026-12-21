@@ -1,56 +1,71 @@
 ---
-title: "Publications"
+title: "Publications · 论文成果"
 ---
 
 \* indicates a verified corresponding author. Within each research area, publications are ordered by year (newest first), then by my position in the author list. Each work is listed once.
 
-## Higher Education Policy and Evaluation
+## Higher Education Policy and Evaluation · 高等教育政策与评价
 
-- Liu, Y., Penner, E. K., Solanki, S., & **Zhou, X.** (2025). [What educator applicants’ short essays tell you about their potential job fit and performance](https://doi.org/10.3138/jehr-2023-0066). *Journal of Education Human Resources, 43(2)*, 275–364.
+- Liu, Y., Penner, E. K., Solanki, S., & **Zhou, X.** (2025). [What educator applicants’ short essays tell you about their potential job fit and performance](https://doi.org/10.3138/jehr-2023-0066). *Journal of Education Human Resources, 43(2)*, 275–364.  
+  从教师岗位申请者的短文看其潜在的岗位匹配度与工作表现
 
 - 李曼丽、党漾、**周雪涵**、詹逸思 (2024). [拔尖学生本科培养的纵向追踪研究：以强基计划为例](https://tje.ioe.tsinghua.edu.cn/oa/DArticle.aspx?id=202406002&type=view). *清华大学教育研究, 45(6)*, 13–24.
 
 - 马莉萍、冯沁雪\*、**周雪涵** (2024). [宁做“鸡头”不做“凤尾”？——新高考背景下优质高中对学生学业表现的影响](https://jyji.cbpt.cnki.net/portal/journal/portal/client/paper/77e60eeebce60686bfbae86a847187e8). *教育与经济, 40(3)*, 47–57.
 
-- Xu, D.\*, Zhang, Q., & **Zhou, X.** (2022). [The impact of low-ability peers on cognitive and noncognitive outcomes: Random assignment evidence on the effects and operating channels](https://doi.org/10.3368/jhr.57.2.0718-9637R2). *Journal of Human Resources, 57(2)*, 555–596.
+- Xu, D.\*, Zhang, Q., & **Zhou, X.** (2022). [The impact of low-ability peers on cognitive and noncognitive outcomes: Random assignment evidence on the effects and operating channels](https://doi.org/10.3368/jhr.57.2.0718-9637R2). *Journal of Human Resources, 57(2)*, 555–596.  
+  低能力同伴对认知与非认知结果的影响：来自随机分配的效应及作用机制证据
 
-- Liu, X., Qin, F., **Zhou, X.**, Hu, X., & Zhang, Y.\* (2020). [Are opportunities to equalize elite high schools discriminatory? Evidence from a quasi-experimental design](https://doi.org/10.1007/s12564-020-09628-y). *Asia Pacific Education Review, 21(3)*, 351–364.
+- Liu, X., Qin, F., **Zhou, X.**, Hu, X., & Zhang, Y.\* (2020). [Are opportunities to equalize elite high schools discriminatory? Evidence from a quasi-experimental design](https://doi.org/10.1007/s12564-020-09628-y). *Asia Pacific Education Review, 21(3)*, 351–364.  
+  促进优质高中入学机会均等的政策是否具有歧视性？——来自准实验研究的证据
 
-- Zhang, Y., & **Zhou, X.** (2017). [Can higher household education expenditure improve the national college entrance exam performance? Empirical evidence from Jinan, China](https://journals.library.columbia.edu/index.php/cice/article/download/11540/5887/29282). *Current Issues in Comparative Education, 19(2)*, 8–32.
+- Zhang, Y., & **Zhou, X.** (2017). [Can higher household education expenditure improve the national college entrance exam performance? Empirical evidence from Jinan, China](https://journals.library.columbia.edu/index.php/cice/article/download/11540/5887/29282). *Current Issues in Comparative Education, 19(2)*, 8–32.  
+  增加家庭教育支出能否提高高考成绩？——来自中国济南的实证证据
 
 - **周雪涵**、张羽 (2015). [高中阶段家庭教育成本及其影响因素分析](https://tje.ioe.tsinghua.edu.cn/oa/darticle.aspx?id=201505015&type=view). *清华大学教育研究, 36(5)*, 110–117.
 
-## Teaching and Learning Quality in the Digital Age
+## Teaching and Learning Quality in the Digital Age · 数智时代教育教学质量
 
-- Ma, L., Cui, H.\*, & **Zhou, X.** (2026). [Examining the digital divide in online learning during the COVID-19 pandemic: Evidence from undergraduates at 28 research universities](https://doi.org/10.1016/j.techsoc.2026.103280). *Technology in Society, 86*, 103280.
+- Ma, L., Cui, H.\*, & **Zhou, X.** (2026). [Examining the digital divide in online learning during the COVID-19 pandemic: Evidence from undergraduates at 28 research universities](https://doi.org/10.1016/j.techsoc.2026.103280). *Technology in Society, 86*, 103280.  
+  新冠疫情期间在线学习中的数字鸿沟：来自28所研究型大学本科生的证据
 
-- **Zhou, X.**, Ma, L.\*, Bu, S., & Ha, W. (2025). [Class size and student academic and behavioral performance in college synchronous online courses](https://doi.org/10.1007/s11162-025-09839-5). *Research in Higher Education, 66*, Article 19.
+- **Zhou, X.**, Ma, L.\*, Bu, S., & Ha, W. (2025). [Class size and student academic and behavioral performance in college synchronous online courses](https://doi.org/10.1007/s11162-025-09839-5). *Research in Higher Education, 66*, Article 19.  
+  高校同步在线课程的班级规模与学生学业和行为表现
 
-- **Zhou, X.**\*, Li, Q., & Xu, D. (2025). [Does professional development for online instruction improve student course outcomes?](https://doi.org/10.1016/j.iheduc.2025.100993) *The Internet and Higher Education, 65*, 100993.
+- **Zhou, X.**\*, Li, Q., & Xu, D. (2025). [Does professional development for online instruction improve student course outcomes?](https://doi.org/10.1016/j.iheduc.2025.100993) *The Internet and Higher Education, 65*, 100993.  
+  面向在线教学的教师专业发展能否改善学生课程学习结果？
 
-- Li, Q., **Zhou, X.**\*, & Xu, D. (2025). [Unlocking success: Key features of college online pedagogical practices that predict better performance](https://doi.org/10.1016/j.compedu.2025.105376). *Computers & Education, 238*, 105376.
+- Li, Q., **Zhou, X.**\*, & Xu, D. (2025). [Unlocking success: Key features of college online pedagogical practices that predict better performance](https://doi.org/10.1016/j.compedu.2025.105376). *Computers & Education, 238*, 105376.  
+  探寻成功之道：预测高校在线课程学生表现的关键教学实践特征
 
-- Xu, D.\*, Li, Q., Orona, G. A., & **Zhou, X.** (2025). [Interaction-oriented instructional practices show promise in enhancing overall performance and narrowing racial achievement gaps in college online courses](https://doi.org/10.24059/olj.v29i3.4626). *Online Learning, 29(3)*, 211–235.
+- Xu, D.\*, Li, Q., Orona, G. A., & **Zhou, X.** (2025). [Interaction-oriented instructional practices show promise in enhancing overall performance and narrowing racial achievement gaps in college online courses](https://doi.org/10.24059/olj.v29i3.4626). *Online Learning, 29(3)*, 211–235.  
+  以互动为导向的教学实践有望提升高校在线课程的整体学习表现并缩小种族学业成就差距
 
-- **Zhou, X.**\*, Li, Q., Xu, D., Li, X., & Fischer, C. (2023). [College online courses have strong design in scaffolding but vary widely in supporting student agency and interactivity](https://doi.org/10.1016/j.iheduc.2023.100912). *The Internet and Higher Education, 58*, 100912.
+- **Zhou, X.**\*, Li, Q., Xu, D., Li, X., & Fischer, C. (2023). [College online courses have strong design in scaffolding but vary widely in supporting student agency and interactivity](https://doi.org/10.1016/j.iheduc.2023.100912). *The Internet and Higher Education, 58*, 100912.  
+  高校在线课程在学习支架设计方面表现突出，但在支持学生能动性与互动方面差异显著
 
-- Xu, D.\*, Ran, F. X., & **Zhou, X.** (2023). [Adopting online learning in college developmental education coursework: Impact on course persistence, completion, and subsequent success](https://doi.org/10.1080/08923647.2021.1964339). *American Journal of Distance Education, 37(1)*, 21–37.
+- Xu, D.\*, Ran, F. X., & **Zhou, X.** (2023). [Adopting online learning in college developmental education coursework: Impact on course persistence, completion, and subsequent success](https://doi.org/10.1080/08923647.2021.1964339). *American Journal of Distance Education, 37(1)*, 21–37.  
+  在高校补习教育课程中采用在线学习：对课程坚持、课程完成及后续学业成功的影响
 
-- Li, Q.\*, **Zhou, X.**, Bostian, B., & Xu, D. (2021). [How can we improve online learning at community colleges? Voices from online instructors and students](https://doi.org/10.24059/olj.v25i3.2362). *Online Learning, 25(3)*, 157–190.
+- Li, Q.\*, **Zhou, X.**, Bostian, B., & Xu, D. (2021). [How can we improve online learning at community colleges? Voices from online instructors and students](https://doi.org/10.24059/olj.v25i3.2362). *Online Learning, 25(3)*, 157–190.  
+  如何改善社区学院的在线学习？——来自在线教师与学生的声音
 
-- Xu, D.\*, Li, Q., & **Zhou, X.** (2020). [Online course quality rubric: A tool box](https://www.olrc.us/uploads/1/2/7/1/127107452/rubric_full_version_0414.pdf). *Online Learning Research Center, University of California, Irvine*. [Research tool]
+- Xu, D.\*, Li, Q., & **Zhou, X.** (2020). [Online course quality rubric: A tool box](https://www.olrc.us/uploads/1/2/7/1/127107452/rubric_full_version_0414.pdf). *Online Learning Research Center, University of California, Irvine*. [Research tool]  
+  在线课程质量评价量规：工具箱
 
 - 刘娟娟、**周雪涵**、徐舜平、张羽 (2017). 乡村中学的翻转课堂研究——以山东省某镇中学为例. *教育发展研究 (Z2)*, 15–24.
 
-## Student Time Use and Learning
+## Student Time Use and Learning · 学生时间利用与学习
 
-- Li, Q., **Zhou, X.**, Xu, D., Baker, R. B., & Holton, A. J. (2024). [Varying impacts: The role of student self-evaluation in navigating learning analytics](https://doi.org/10.1145/3657604.3664715). *Proceedings of the Eleventh ACM Conference on Learning @ Scale*, 535–538. [Conference paper]
+- Li, Q., **Zhou, X.**, Xu, D., Baker, R. B., & Holton, A. J. (2024). [Varying impacts: The role of student self-evaluation in navigating learning analytics](https://doi.org/10.1145/3657604.3664715). *Proceedings of the Eleventh ACM Conference on Learning @ Scale*, 535–538. [Conference paper]  
+  差异化影响：学生自我评价在运用学习分析中的作用
 
-- **Zhou, X.**\*, Li, Q., Xu, D., Holton, A., & Sato, B. (2023). [The promise of using study-together groups to promote engagement and performance in online courses: Experimental evidence on academic and non-cognitive outcomes](https://doi.org/10.1016/j.iheduc.2023.100922). *The Internet and Higher Education, 59*, 100922.
+- **Zhou, X.**\*, Li, Q., Xu, D., Holton, A., & Sato, B. (2023). [The promise of using study-together groups to promote engagement and performance in online courses: Experimental evidence on academic and non-cognitive outcomes](https://doi.org/10.1016/j.iheduc.2023.100922). *The Internet and Higher Education, 59*, 100922.  
+  共同学习小组在促进在线课程学习投入与表现方面的潜力：关于学业与非认知结果的实验证据
 
 - **周雪涵**、李秋劼、徐笛、布拉德·博斯蒂安 (2022). [如何在在线学习中取得成功——基于美国18所社区学院的学生开放式问卷调查](https://ccj.pku.edu.cn/article/info?aid=344404988). *北京大学教育评论 (3)*, 42–62+188.
 
-## Generative AI and Educational Innovation
+## Generative AI and Educational Innovation · 生成式人工智能与教育创新
 
 - **周雪涵**、马莉萍、郑翔睿 (2026). [“态度—行为—能力”框架下的大学生生成式人工智能使用研究：特征、差异与关联分析](https://zdjy.cbpt.cnki.net/portal/journal/portal/client/paper/35250de390a3003e448d664c70c25478). *中国电化教育 (5)*, 57–66.
 
