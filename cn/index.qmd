@@ -1,47 +1,45 @@
 ---
 title: "周雪涵"
-subtitle: "北京大学教育经济研究所"
 lang: zh
+toc: false
+include-in-header:
+  text: |
+    <style>#title-block-header { display: none; }</style>
 ---
 
-::: {.lead}
-我的研究关注高等教育政策、学生学习与发展，以及数智时代教育教学实践与干预项目的效果评估。
+::: {.home-profile}
+
+::: {.hero}
+
+::: {.hero-photo}
+![](../assets/xuehan-zhou.jpg){fig-alt="周雪涵个人照片"}
 :::
 
-我尤其关注教育环境与制度安排如何影响学生的学习体验、时间利用和学业结果，以及如何通过严谨的实证研究为高等教育改进提供证据。
+::: {.hero-text}
 
-::: {.profile-links}
+## 周雪涵 · Xuehan Zhou {.unnumbered}
+
+[助理教授]{.academic-title}
+
+::: {.affiliation}
+北京大学教育学院  
+教育经济研究所
+:::
+
+::: {.home-links}
 [电子邮件](mailto:xuehanz@pku.edu.cn) · [GitHub](https://github.com/xuehanzpku) · [Google Scholar](https://scholar.google.com/citations?user=Xdfbpc0AAAAJ&hl=en)
 :::
 
-## 研究方向
-
-::: {layout-ncol=2}
-::: {.research-card}
-### 高等教育政策
-
-高等教育政策评价、制度改革与学生发展结果。
 :::
 
-::: {.research-card}
-### 学生时间与学习
-
-时间配置、时间管理、学业拖延与学生发展。
 :::
 
-::: {.research-card}
-### 数字化学习与教育技术
+::: {.home-intro}
 
-在线教学质量、人工智能辅助学习与数字化教育。
+我的研究聚焦高等教育政策评价和数智时代高等教育教学质量，关注教育政策、制度环境与新兴技术如何影响学生的学习体验、时间利用及发展结果。
+
+我主要采用定量研究方法、纵向数据分析、实验与准实验研究设计，为高等教育政策制定和教学实践改进提供实证依据。
+
 :::
 
-::: {.research-card}
-### 循证教育干预
-
-运用随机实验和定量方法评估教育项目与教学实践。
 :::
-:::
-
-## 当前研究
-
-目前的研究包括大学生时间管理与自主学习、高等教育政策对学生发展的影响，以及生成式人工智能在教学与学习中的应用。

@@ -6,6 +6,8 @@ include-in-header:
     <style>#title-block-header { display: none; }</style>
 ---
 
+::: {.home-profile}
+
 ::: {.hero}
 
 ::: {.hero-photo}
@@ -18,11 +20,21 @@ include-in-header:
 
 [Assistant Professor]{.academic-title}
 
+::: {.affiliation}
 Institute of Economics of Education  
 Graduate School of Education  
 Peking University
+:::
 
+::: {.home-links}
 [Email](mailto:xuehanz@pku.edu.cn) · [GitHub](https://github.com/xuehanzpku) · [Google Scholar](https://scholar.google.com/citations?user=Xdfbpc0AAAAJ&hl=en)
+:::
+
+:::
+
+:::
+
+::: {.home-intro}
 
 My research focuses on higher education policy evaluation and the quality of teaching and learning in the digital age. I study how educational policies, institutional environments, and emerging technologies shape students’ educational experiences and outcomes.
 
@@ -31,42 +43,3 @@ My work draws on quantitative research methods, longitudinal data, and experimen
 :::
 
 :::
-
-## Research interests
-
-::: {.research-grid}
-
-::: {.research-card}
-### Higher Education Policy and Evaluation
-
-Policy evaluation, institutional reform, and student learning and development in higher education.
-:::
-
-::: {.research-card}
-### Teaching and Learning Quality in the Digital Age
-
-Online teaching quality, instructional practices, and technology-enhanced learning environments.
-:::
-
-::: {.research-card}
-### Student Time Use and Learning
-
-Time allocation, time management, self-regulated learning, and academic procrastination.
-:::
-
-::: {.research-card}
-### Generative AI and Educational Innovation
-
-AI literacy, AI-supported learning, and the implications of generative AI for student development.
-:::
-
-:::
-
-## Selected publications
-
-- Li, Q., Zhou, X.*, & Xu, D. (2025). [Unlocking success: Key features of college online pedagogical practices that predict better performance](https://doi.org/10.1016/j.compedu.2025.105376). *Computers & Education, 238*, 105376.
-- Zhou, X., Ma, L., Bu, S., & Ha, W. (2025). [Class size and student academic and behavioral performance in college synchronous online courses](https://doi.org/10.1007/s11162-025-09839-5). *Research in Higher Education, 66*, 19.
-- Zhou, X.*, Li, Q., & Xu, D. (2025). [Does professional development for online instruction improve student course outcomes?](https://doi.org/10.1016/j.iheduc.2025.100993). *The Internet and Higher Education, 65*, 100993.
-- Zhou, X.*, Li, Q., Xu, D., Holton, A., & Sato, B. (2023). [The promise of using study-together groups to promote engagement and performance in online courses](https://doi.org/10.1016/j.iheduc.2023.100922). *The Internet and Higher Education, 59*, 100922.
-
-[View all publications →](publications.qmd)
