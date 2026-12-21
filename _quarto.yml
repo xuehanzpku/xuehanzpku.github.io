@@ -3,6 +3,7 @@ project:
   output-dir: _site
   resources:
     - assets/advanced-quantitative-methods-syllabus-2026.pdf
+    - assets/xuehan-zhou-cv.pdf
 
 website:
   title: "Xuehan Zhou"
@@ -19,6 +20,8 @@ website:
         text: Grants
       - href: teaching.qmd
         text: Teaching
+      - href: assets/xuehan-zhou-cv.pdf
+        text: CV
   page-footer:
     center: "© 2026 Xuehan Zhou · Built with Quarto"
     background: light
